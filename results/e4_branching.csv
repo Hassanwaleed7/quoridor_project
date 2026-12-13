@@ -1,0 +1,3 @@
+move_generator,avg_branching,ab_d2_nodes,ab_d2_seconds
+all legal moves,125,389,0.028
+candidate walls (ours),10.7,39,0.003

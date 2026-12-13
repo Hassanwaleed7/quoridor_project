@@ -1,0 +1,341 @@
+{
+  "pruning_keeps_decision": true,
+  "pruning_keeps_decision_per_heuristic": true,
+  "e1": [
+    {
+      "algorithm": "No pruning",
+      "depth": 1,
+      "avg_nodes": 11,
+      "avg_seconds": 0.0012,
+      "avg_cutoffs": 0
+    },
+    {
+      "algorithm": "No pruning",
+      "depth": 2,
+      "avg_nodes": 196,
+      "avg_seconds": 0.0228,
+      "avg_cutoffs": 0
+    },
+    {
+      "algorithm": "No pruning",
+      "depth": 3,
+      "avg_nodes": 2417,
+      "avg_seconds": 0.3458,
+      "avg_cutoffs": 0
+    },
+    {
+      "algorithm": "Alpha-Beta pruning",
+      "depth": 1,
+      "avg_nodes": 11,
+      "avg_seconds": 0.0016,
+      "avg_cutoffs": 0
+    },
+    {
+      "algorithm": "Alpha-Beta pruning",
+      "depth": 2,
+      "avg_nodes": 39,
+      "avg_seconds": 0.0042,
+      "avg_cutoffs": 9.6
+    },
+    {
+      "algorithm": "Alpha-Beta pruning",
+      "depth": 3,
+      "avg_nodes": 179,
+      "avg_seconds": 0.0221,
+      "avg_cutoffs": 27
+    },
+    {
+      "algorithm": "Alpha-Beta pruning",
+      "depth": 4,
+      "avg_nodes": 651,
+      "avg_seconds": 0.0703,
+      "avg_cutoffs": 144.9
+    },
+    {
+      "algorithm": "Alpha-Beta, random order",
+      "depth": 1,
+      "avg_nodes": 11,
+      "avg_seconds": 0.0017,
+      "avg_cutoffs": 0
+    },
+    {
+      "algorithm": "Alpha-Beta, random order",
+      "depth": 2,
+      "avg_nodes": 80,
+      "avg_seconds": 0.0193,
+      "avg_cutoffs": 7.9
+    },
+    {
+      "algorithm": "Alpha-Beta, random order",
+      "depth": 3,
+      "avg_nodes": 446,
+      "avg_seconds": 0.0971,
+      "avg_cutoffs": 61.5
+    },
+    {
+      "algorithm": "Alpha-Beta, random order",
+      "depth": 4,
+      "avg_nodes": 2922,
+      "avg_seconds": 0.7042,
+      "avg_cutoffs": 364
+    }
+  ],
+  "e2": [
+    {
+      "a": "Random",
+      "b": "ShortestPath",
+      "games": 12,
+      "wins": 0,
+      "draws": 0,
+      "losses": 12,
+      "score": 0.0,
+      "avg_plies": 18.2
+    },
+    {
+      "a": "Random",
+      "b": "Minimax-d1",
+      "games": 12,
+      "wins": 0,
+      "draws": 0,
+      "losses": 12,
+      "score": 0.0,
+      "avg_plies": 18.7
+    },
+    {
+      "a": "Random",
+      "b": "Minimax-d2",
+      "games": 12,
+      "wins": 0,
+      "draws": 0,
+      "losses": 12,
+      "score": 0.0,
+      "avg_plies": 20.8
+    },
+    {
+      "a": "Random",
+      "b": "Minimax-d3",
+      "games": 12,
+      "wins": 0,
+      "draws": 0,
+      "losses": 12,
+      "score": 0.0,
+      "avg_plies": 25.5
+    },
+    {
+      "a": "ShortestPath",
+      "b": "Minimax-d1",
+      "games": 12,
+      "wins": 6,
+      "draws": 0,
+      "losses": 6,
+      "score": 0.5,
+      "avg_plies": 16.5
+    },
+    {
+      "a": "ShortestPath",
+      "b": "Minimax-d2",
+      "games": 12,
+      "wins": 0,
+      "draws": 0,
+      "losses": 12,
+      "score": 0.0,
+      "avg_plies": 22.3
+    },
+    {
+      "a": "ShortestPath",
+      "b": "Minimax-d3",
+      "games": 12,
+      "wins": 0,
+      "draws": 0,
+      "losses": 12,
+      "score": 0.0,
+      "avg_plies": 26
+    },
+    {
+      "a": "Minimax-d1",
+      "b": "Minimax-d2",
+      "games": 12,
+      "wins": 0,
+      "draws": 0,
+      "losses": 12,
+      "score": 0.0,
+      "avg_plies": 22.3
+    },
+    {
+      "a": "Minimax-d1",
+      "b": "Minimax-d3",
+      "games": 12,
+      "wins": 0,
+      "draws": 0,
+      "losses": 12,
+      "score": 0.0,
+      "avg_plies": 26.5
+    },
+    {
+      "a": "Minimax-d2",
+      "b": "Minimax-d3",
+      "games": 12,
+      "wins": 2,
+      "draws": 0,
+      "losses": 10,
+      "score": 0.16666666666666666,
+      "avg_plies": 73.7
+    }
+  ],
+  "e3": [
+    {
+      "variant": "H1",
+      "avg_score": 0.517
+    },
+    {
+      "variant": "H1+tempo",
+      "avg_score": 0.517
+    },
+    {
+      "variant": "H1+race",
+      "avg_score": 0.517
+    },
+    {
+      "variant": "H1+walls",
+      "avg_score": 0.417
+    },
+    {
+      "variant": "H1+flex",
+      "avg_score": 0.467
+    },
+    {
+      "variant": "H2",
+      "avg_score": 0.567
+    }
+  ],
+  "e4": [
+    {
+      "move_generator": "all legal moves",
+      "avg_branching": 125,
+      "ab_d2_nodes": 389,
+      "ab_d2_seconds": 0.028
+    },
+    {
+      "move_generator": "candidate walls (ours)",
+      "avg_branching": 10.7,
+      "ab_d2_nodes": 39,
+      "ab_d2_seconds": 0.003
+    }
+  ],
+  "e5": [
+    {
+      "heuristic": "H1",
+      "algorithm": "Minimax",
+      "depth": 1,
+      "avg_nodes": 11,
+      "avg_seconds": 0.0012,
+      "avg_path_gap": -2.08
+    },
+    {
+      "heuristic": "H1",
+      "algorithm": "Minimax",
+      "depth": 2,
+      "avg_nodes": 196,
+      "avg_seconds": 0.0264,
+      "avg_path_gap": -2.08
+    },
+    {
+      "heuristic": "H1",
+      "algorithm": "Minimax",
+      "depth": 3,
+      "avg_nodes": 2417,
+      "avg_seconds": 0.3328,
+      "avg_path_gap": -2.08
+    },
+    {
+      "heuristic": "H1",
+      "algorithm": "Alpha-Beta",
+      "depth": 1,
+      "avg_nodes": 11,
+      "avg_seconds": 0.0011,
+      "avg_path_gap": -2.08
+    },
+    {
+      "heuristic": "H1",
+      "algorithm": "Alpha-Beta",
+      "depth": 2,
+      "avg_nodes": 39,
+      "avg_seconds": 0.0031,
+      "avg_path_gap": -2.08
+    },
+    {
+      "heuristic": "H1",
+      "algorithm": "Alpha-Beta",
+      "depth": 3,
+      "avg_nodes": 179,
+      "avg_seconds": 0.0191,
+      "avg_path_gap": -2.08
+    },
+    {
+      "heuristic": "H2",
+      "algorithm": "Minimax",
+      "depth": 1,
+      "avg_nodes": 11,
+      "avg_seconds": 0.0024,
+      "avg_path_gap": -2.08
+    },
+    {
+      "heuristic": "H2",
+      "algorithm": "Minimax",
+      "depth": 2,
+      "avg_nodes": 196,
+      "avg_seconds": 0.0509,
+      "avg_path_gap": -2.08
+    },
+    {
+      "heuristic": "H2",
+      "algorithm": "Minimax",
+      "depth": 3,
+      "avg_nodes": 2417,
+      "avg_seconds": 0.4281,
+      "avg_path_gap": -2.08
+    },
+    {
+      "heuristic": "H2",
+      "algorithm": "Alpha-Beta",
+      "depth": 1,
+      "avg_nodes": 11,
+      "avg_seconds": 0.0019,
+      "avg_path_gap": -2.08
+    },
+    {
+      "heuristic": "H2",
+      "algorithm": "Alpha-Beta",
+      "depth": 2,
+      "avg_nodes": 42,
+      "avg_seconds": 0.0059,
+      "avg_path_gap": -2.08
+    },
+    {
+      "heuristic": "H2",
+      "algorithm": "Alpha-Beta",
+      "depth": 3,
+      "avg_nodes": 198,
+      "avg_seconds": 0.0288,
+      "avg_path_gap": -2.08
+    }
+  ],
+  "e5_same_move_count": {
+    "H2 vs H1 (depth 1)": 9,
+    "H2 vs H1 (depth 2)": 8,
+    "H2 vs H1 (depth 3)": 8
+  },
+  "e6": [
+    {
+      "a": "H1",
+      "b": "H2",
+      "games": 40,
+      "wins": 19,
+      "draws": 0,
+      "losses": 21,
+      "score": 0.475,
+      "avg_plies": 74.3
+    }
+  ],
+  "seconds": 247
+}

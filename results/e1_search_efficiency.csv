@@ -1,0 +1,12 @@
+algorithm,depth,avg_nodes,avg_seconds,avg_cutoffs
+No pruning,1,11,0.0012,0
+No pruning,2,196,0.0228,0
+No pruning,3,2417,0.3458,0
+Alpha-Beta pruning,1,11,0.0016,0
+Alpha-Beta pruning,2,39,0.0042,9.6
+Alpha-Beta pruning,3,179,0.0221,27
+Alpha-Beta pruning,4,651,0.0703,144.9
+"Alpha-Beta, random order",1,11,0.0017,0
+"Alpha-Beta, random order",2,80,0.0193,7.9
+"Alpha-Beta, random order",3,446,0.0971,61.5
+"Alpha-Beta, random order",4,2922,0.7042,364

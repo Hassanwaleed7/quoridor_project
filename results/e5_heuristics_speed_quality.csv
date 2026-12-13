@@ -1,0 +1,13 @@
+heuristic,algorithm,depth,avg_nodes,avg_seconds,avg_path_gap
+H1,Minimax,1,11,0.0012,-2.08
+H1,Minimax,2,196,0.0264,-2.08
+H1,Minimax,3,2417,0.3328,-2.08
+H1,Alpha-Beta,1,11,0.0011,-2.08
+H1,Alpha-Beta,2,39,0.0031,-2.08
+H1,Alpha-Beta,3,179,0.0191,-2.08
+H2,Minimax,1,11,0.0024,-2.08
+H2,Minimax,2,196,0.0509,-2.08
+H2,Minimax,3,2417,0.4281,-2.08
+H2,Alpha-Beta,1,11,0.0019,-2.08
+H2,Alpha-Beta,2,42,0.0059,-2.08
+H2,Alpha-Beta,3,198,0.0288,-2.08

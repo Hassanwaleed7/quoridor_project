@@ -1,0 +1,11 @@
+a,b,games,wins,draws,losses,score,avg_plies
+Random,ShortestPath,12,0,0,12,0.0,18.2
+Random,Minimax-d1,12,0,0,12,0.0,18.7
+Random,Minimax-d2,12,0,0,12,0.0,20.8
+Random,Minimax-d3,12,0,0,12,0.0,25.5
+ShortestPath,Minimax-d1,12,6,0,6,0.5,16.5
+ShortestPath,Minimax-d2,12,0,0,12,0.0,22.3
+ShortestPath,Minimax-d3,12,0,0,12,0.0,26
+Minimax-d1,Minimax-d2,12,0,0,12,0.0,22.3
+Minimax-d1,Minimax-d3,12,0,0,12,0.0,26.5
+Minimax-d2,Minimax-d3,12,2,0,10,0.16666666666666666,73.7
